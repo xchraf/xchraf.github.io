@@ -191,3 +191,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (max-width: 760px) {
   .vector-field-comparison { grid-template-columns: 1fr; }
 }
+
+.recent-visits { position: relative; margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.visitor-map { max-width: 660px; margin-inline: auto; }
+.visitor-feed { max-width: 420px; margin: 1rem auto 0; }
+.visitor-pixel { position: absolute; inset: 0 auto auto 0; opacity: 0; pointer-events: none; }
