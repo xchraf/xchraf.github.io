@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic website of Achraf El Messaoudi, FEMTO-ST, Besançon.">
+<title>Research · Achraf El Messaoudi</title>
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/analytics.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html">Achraf El Messaoudi</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="papers.html">Papers</a><a href="teaching.html">Teaching</a><a href="news.html">News</a><a href="cv.html">CV</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap inner research-story">
+<h1>Research</h1>
+<p class="page-description">One research question currently guides my work. How can we learn models of <strong>complex multiphysics nonlinear systems</strong> from data and use them to control the real systems with <strong>physical guarantees</strong>?</p>
+<div class="research-opening">
+<div>
+<h2>What I call a system</h2>
+<p>A flexible structure on an experimental bench is a good starting point. I can apply an input and use sensors to measure how parts of the structure move. The system I want to understand is the set of dynamics that connects the input I apply, the motion of the whole structure, and the measurements I get back.</p>
+<p>An electrical input, for example, can deform the structure mechanically. That deformation varies along the structure, and the response can change nonlinearly with the input. A few sensors record only part of what happens, so the first challenge is to infer the dynamics from those partial measurements.</p>
+</div>
+<figure><img src="assets/media/research-bench.jpg" width="1600" height="1067" alt="Achraf adjusting an experimental setup on an optical table"><figcaption>Working on the experimental setup at FEMTO-ST.</figcaption></figure>
+</div>
+<section class="research-chapter research-model">
+<h2>What the model should learn</h2>
+<p>To learn from those measurements, I start with what we already know about the physics. The port-Hamiltonian formalism lets me describe how the structure stores and dissipates energy, how energy moves between its components, and how it exchanges power with its surroundings. This gives me a way to tie the electrical input and the mechanical motion together in the same model.</p>
+<p>With that structure in place, I can use data to learn the relationships that are hard to specify ahead of time. I am interested in recovering explicit equations so I can inspect what the model has learned. I also explore graph representations to describe how local interactions give rise to motion across the structure.</p>
+<div class="research-photo-pair">
+<figure><img src="assets/media/research-setup.jpg" width="1067" height="1600" loading="lazy" alt="Close-up of the experimental setup and its instrumentation"><figcaption>Setting up a laser sensor to measure the displacement of the flexible structure.</figcaption></figure>
+<figure><img src="assets/media/research-whiteboard.jpg" width="1600" height="1067" alt="A discussion at a whiteboard showing a neural network and port-Hamiltonian equations"><figcaption>Discussing how a neural network can learn the components of a port-Hamiltonian model.</figcaption></figure>
+</div>
+</section>
+<section class="research-chapter research-experiment">
+<h2>Back to the experiment</h2>
+<p>Once I have learned a model, I want to use it on the same kind of system that gave me the data. Can it estimate motion in places where I have no sensors? Can it help me choose an input that produces the deformation I want?</p>
+<p>Those two questions sit at the intersection of system identification, observer design, and control. At FEMTO-ST, I am fortunate to work with supervisors whose expertise brings these areas together.</p>
+<p>Pr. <a href="https://scholar.google.com/citations?user=GfDkTtgAAAAJ&amp;hl=fr" title="Google Scholar profile">Yann Le Gorrec</a> and Pr. <a href="https://scholar.google.com/citations?user=_P-RMtkAAAAJ&amp;hl=en&amp;oi=ao" title="Google Scholar profile">Yongxin Wu</a> work on distributed parameter systems, using the port-Hamiltonian framework for modeling, nonlinear control, and observer design. Dr. <a href="https://scholar.google.com/citations?user=gE5RRyEAAAAJ" title="Google Scholar profile">Karim Cherifi</a> works on nonlinear system identification and physics-informed machine learning, including methods that learn port-Hamiltonian models from data. My PhD lies at the intersection of my supervisors’ areas of expertise.</p>
+<figure class="research-team-photo"><img src="assets/media/research-team.jpg" width="1600" height="1067" loading="lazy" alt="Three researchers gathered around the experimental setup"><figcaption>At the experimental bench with Yongxin Wu and Karim Cherifi.</figcaption></figure>
+<p><a href="papers.html">See publications and preprints →</a></p>
+</section>
+</div></main>
+<footer><div class="wrap bar"><span>© Achraf El Messaoudi</span><a href="mailto:achraf.elmessaoudi@femto-st.fr">Contact</a><button type="button" id="privacy" hidden>Privacy settings</button></div></footer>
+</body></html>
